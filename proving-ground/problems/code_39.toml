@@ -1,0 +1,15 @@
+id = "code_39"
+kind = "settle"
+theorem = "WeightCodes.code_39"
+statement = "WeightCodes.code_39.Statement"
+level = "hard"
+standing = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "A one-word improvement on William Echols's 38-word code, or a universal proof that 38 is optimal. Positive answers can give 39 decimal bit masks and check valid. Do not require linearity, a particular group, or containment of the incumbent. The published 38 cannot be extended by just inserting a word or replacing one word with two; try a wider rearrangement or a fresh start. See README and NOVELTY.md for sources."
+[source]
+id = "A(29,14,13); Brouwer's distance-14 table, Echols's 38-word code"
+address = "https://aeb.win.tue.nl/codes/Andw.html#d14"
+in_words = "Do there exist 39 distinct binary strings of length 29, each with exactly 13 ones, such that every two strings differ in at least 14 coordinates?"
+unsolved_as_of = 2026-12-07

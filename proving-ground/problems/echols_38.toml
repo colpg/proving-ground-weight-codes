@@ -1,0 +1,14 @@
+id = "echols_38"
+kind = "prove"
+theorem = "WeightCodes.echols_38"
+statement = "WeightCodes.echols_38.Statement"
+level = "warm-up"
+standing = "known"
+places = 1
+uses = []
+fidelity = "unreviewed"
+note = "Published positive control, not a discovery. The checked reference proof encodes William Echols's witness, with attribution and original licence."
+[source]
+id = "William Echols, arXiv:2608.13906 and public code archive"
+address = "https://github.com/williamechols/cwc-seeded-tabu-search/blob/4f0bf18b094fb15c3634001ea8aed847e8353d1c/codes/29_14_13_38.txt"
+in_words = "38 binary words meet the same length, weight and distance conditions."

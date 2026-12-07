@@ -1,0 +1,7 @@
+title = "Can 39 binary words of length 29 each have 13 ones and differ in at least 14 places?"
+licence = "Apache-2.0"
+statements = "WeightCodes.Statements"
+roots = ["code_39"]
+permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
+may_import = ["WeightCodes"]
+report_to = "https://aeb.win.tue.nl/codes/Andw.html"

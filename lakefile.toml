@@ -1,0 +1,15 @@
+name = "weight_codes"
+defaultTargets = ["WeightCodes"]
+[[lean_lib]]
+name = "WeightCodes"
+[[lean_lib]]
+name = "Checks"
+[[lean_lib]]
+name = "Problems"
+globs = ["Problems.+"]
+[[lean_lib]]
+name = "Proofs"
+globs = ["Proofs.+"]
+[[lean_lib]]
+name = "Cuts"
+globs = ["Cuts.+"]
