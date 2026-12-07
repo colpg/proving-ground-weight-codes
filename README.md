@@ -23,6 +23,8 @@ c++ -O3 -std=c++20 tools/check_neighborhood.cpp -o check-neighborhood
 ./check-neighborhood < incumbent.txt
 ```
 
+**Search update:** The [7 December search packet](research/2026-12-07/README.md) gives a verified, inequivalent 38-word seed and three reproducible limits: no exchange of up to eight original rows reaches 39; retaining the 13 disjoint pairs caps the published core at 38; and a complete 29-cycle cannot be extended even once. These are restrictions on search, not a negative answer to the problem.
+
 ## Checking and attribution
 
 Pinned Lean 4.36.0, standard library only. With Lean, Python 3.11+ and bubblewrap installed: run `python3 tools/make_challenges.py --check`, `bash tools/build.sh`, `bash tools/build.sh Checks` and `python3 tools/check_answers.py`. The last command replays the known certificate in a temporary copy using the paranoid comparator. It does not submit it as a new discovery or overwrite a participant's answer.
